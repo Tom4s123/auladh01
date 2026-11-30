@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <style>
+        .card_wrapper{
+            container-name: card;
+            container-type: inline-size;
+        }
+
+        .card{
+            display: flex;
+            flex-direction: column;
+        }
+        .card img{
+            width: 60%;
+        }
+
+        @container card (width >= 500px) {
+            .card{
+                flex-direction: row;   
+            }
+            .card img{
+                width: 40%;
+            }
+        }
+        </style>
+    </head>
+    <body>
+        <div class="card_wrapper">
+            <div class="card">
+                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg" alt="Image">
+                <div>
+                    <h2>Titulo</h2>
+                    <p>Qualquer coisa aqui.</p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+
