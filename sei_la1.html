@@ -1,91 +1,93 @@
 <html>
-    <head>
-        <style>
-            #menu{
-                
-            }
 
-            .cartao1{
-                border: 1px solid black;
-                width: 300px;
-                height: 300px;
-                display: flex;
+<head>
+    <style>
 
-                flex-direction: column;
-            }
-            .cartao2{
-                border: 1px solid black;
-                width: 300px;
-                height: 300px;
-                display: flex;
-
-                flex-direction: column;
-            }
-            .cartao3{
-                border: 1px solid black;
-                width: 300px;
-                height: 300px;
-                display: flex;
-
-                flex-direction: column;
-            }
-            .cartao4{
-                border: 1px solid black;
-                width: 300px;
-                height: 300px;
-                display: flex;
-
-                flex-direction: column;
-            }
-            .cla{
-                display: flex;
-                flex-wrap: center;
-                align-items: center;
-                justify-content: center;
-                gap: 10%;
-            }
-        </style>
-        
+        .cartao {
+            border: 1px solid black;
+            width: 300px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+        }
 
 
-        
-    
-    </head>
-    <body>
-        <button popovertarget="menu">Menu Secções
-        </button>
-        <nav id ="menu" popovertarget="menu">...</nav>
-        
+        .cla {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10%;
+        }
+
+        :root {
+            --error-color: red;
+            --success-color: green;
+        }
+        input:user-invalid {
+            border: 5px solid var(--error-color);
+        }
+        input:user-valid {
+            border: 5px solid var(--success-color);
+        }
+
+
+    </style>
+
+
+
+
+
+</head>
+
+<body>
+    <button popovertarget="menu">Menu Secções
+    </button>
+    <nav id="menu" popover>
         <div class="cla">
-            <div class="cartao1">
-                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg" alt="Image">
+            <div class="cartao">
+                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg"
+                    alt="Image">
                 <div>
                     <h2>Titulo</h2>
                     <p>Qualquer coisa aqui.</p>
+                    <input type="number" placeholder="Digite de 1 a 5" min="1" max="5">
                 </div>
             </div>
-            <div class="cartao2">
-                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg" alt="Image">
+            <div class="cartao">
+                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg"
+                    alt="Image">
                 <div>
                     <h2>Titulo</h2>
                     <p>Qualquer coisa aqui.</p>
+                    <input type="number" placeholder="Digite de 1 a 5" min="1" max="5">
                 </div>
-            </div><div class="cartao3">
-                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg" alt="Image">
+            </div>
+            <div class="cartao">
+                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg"
+                    alt="Image">
                 <div>
                     <h2>Titulo</h2>
                     <p>Qualquer coisa aqui.</p>
+                    <input type="number" placeholder="Digite de 1 a 5" min="1" max="5">
                 </div>
-            </div><div class="cartao4">
-                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg" alt="Image">
+            </div>
+            <div class="cartao">
+                <img src="https://static.vecteezy.com/ti/fotos-gratis/t2/57068323-solteiro-fresco-vermelho-morango-em-mesa-verde-fundo-comida-fruta-doce-macro-suculento-plantar-imagem-foto.jpg"
+                    alt="Image">
                 <div>
                     <h2>Titulo</h2>
                     <p>Qualquer coisa aqui.</p>
+                    <input type="number" placeholder="Digite de 1 a 5" min="1" max="5">
                 </div>
             </div>
         </div>
 
+    </nav>
 
 
-    </body>
+
+
+</body>
+
 </html>
