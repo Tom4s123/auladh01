@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <style>
+            :root{
+                --error-color: red;
+                --success-color: green;
+            }
+            
+            body{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                
+            }
+
+            #form{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            
+
+            input:user-valid{
+                border: 2px solid var(--success-color);
+            }
+            input:user-invalid{
+                border: 2px solid var(--error-color);
+            }
+        </style>
+    </head>
+    <body>
+        <div id="form">
+            <form action="#">
+                <label for="username">Username:</label>
+                <input id="username" type="text" name="username" placeholder="Enter your username" required>
+                <label for="password">Password:</label>
+                <input id="password" type="password" name="password" placeholder="Enter your password" required>
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+                <button>Enviar</button>
+                </form>
+        </div>
+        </form>
+    </body>
+</html>
